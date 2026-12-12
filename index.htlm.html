@@ -1,0 +1,2041 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Induwara &amp; Thavinsa Love Story</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Inter, Playfair Display, and Noto Sans Sinhala -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Noto+Sans+Sinhala:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    /* =========================================================================
+       CUSTOM THEME & ANIMATIONS (BLACK & RED ROMANTIC GIFT THEME)
+       ========================================================================= */
+    :root {
+      --bg-obsidian: #07070a;
+      --bg-card: #111117;
+      --crimson-primary: #e11d48;
+      --crimson-deep: #881337;
+      --crimson-glow: rgba(225, 29, 72, 0.42);
+    }
+
+    html {
+      scroll-behavior: smooth;
+      font-family: 'Inter', 'Noto Sans Sinhala', sans-serif;
+    }
+
+    body {
+      background-color: var(--bg-obsidian);
+      color: #f8fafc;
+      overflow-x: hidden;
+    }
+
+    .font-serif-title {
+      font-family: 'Playfair Display', 'Noto Sans Sinhala', serif;
+    }
+
+    .font-sinhala {
+      font-family: 'Noto Sans Sinhala', 'Inter', sans-serif;
+    }
+
+    /* Ambient Crimson Card Styling */
+    .crimson-card {
+      background: linear-gradient(145deg, rgba(22, 12, 18, 0.94), rgba(11, 11, 16, 0.97));
+      border: 1px solid rgba(225, 29, 72, 0.28);
+      box-shadow: 0 12px 35px -10px rgba(0, 0, 0, 0.85), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+      transition: transform 0.28s ease, border-color 0.28s ease, box-shadow 0.28s ease;
+    }
+
+    .crimson-card:hover {
+      border-color: rgba(244, 63, 94, 0.55);
+      box-shadow: 0 18px 45px -10px rgba(225, 29, 72, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    /* Crimson Gradient Button */
+    .btn-crimson {
+      background: linear-gradient(135deg, #f43f5e 0%, #be123c 100%);
+      box-shadow: 0 6px 22px -4px rgba(225, 29, 72, 0.55);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .btn-crimson:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 10px 28px -4px rgba(244, 63, 94, 0.72);
+      filter: brightness(1.06);
+    }
+
+    .btn-crimson:active {
+      transform: scale(0.97);
+    }
+
+    /* 3D Gift Box Styling & Lid Pop Animation */
+    .gift-scene {
+      perspective: 900px;
+    }
+
+    .gift-box-wrap {
+      position: relative;
+      width: 148px;
+      height: 148px;
+      margin: 0 auto;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+    }
+
+    .gift-box-wrap:hover {
+      transform: scale(1.05);
+    }
+
+    .gift-base {
+      position: absolute;
+      bottom: 0;
+      left: 10px;
+      width: 128px;
+      height: 106px;
+      border-radius: 14px;
+      background: linear-gradient(160deg, #e11d48 0%, #881337 100%);
+      border: 1px solid rgba(251, 113, 133, 0.45);
+      box-shadow: 0 18px 36px rgba(225, 29, 72, 0.45);
+    }
+
+    .gift-base::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 22px;
+      height: 100%;
+      background: linear-gradient(180deg, #fde047 0%, #eab308 100%);
+    }
+
+    .gift-lid {
+      position: absolute;
+      top: 16px;
+      left: 4px;
+      width: 140px;
+      height: 34px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, #fb7185 0%, #be123c 100%);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+      transform-origin: left bottom;
+      transition: transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.5s ease;
+      z-index: 3;
+    }
+
+    .gift-lid::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 22px;
+      height: 100%;
+      background: linear-gradient(180deg, #fde047 0%, #eab308 100%);
+    }
+
+    .gift-bow {
+      position: absolute;
+      top: -16px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 32px;
+      line-height: 1;
+      filter: drop-shadow(0 4px 10px rgba(250, 204, 21, 0.45));
+    }
+
+    .gift-box-wrap.opened .gift-lid {
+      transform: rotate(-52deg) translate(-22px, -38px);
+      opacity: 0;
+    }
+
+    /* Floating Kisses & Hearts Overlay */
+    #kissLayer {
+      pointer-events: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      overflow: hidden;
+    }
+
+    .floating-kiss {
+      position: fixed;
+      user-select: none;
+      pointer-events: none;
+      will-change: transform, opacity;
+      animation: kissFloatUp var(--dur, 2.6s) cubic-bezier(0.16, 1, 0.3, 1) forwards;
+      filter: drop-shadow(0 6px 14px rgba(225, 29, 72, 0.55));
+    }
+
+    @keyframes kissFloatUp {
+      0% {
+        opacity: 0;
+        transform: translate(-50%, -50%) scale(0.35) rotate(var(--rotStart, -12deg));
+      }
+      18% {
+        opacity: 1;
+        transform: translate(calc(-50% + var(--driftX, 0px) * 0.25), calc(-50% - 45px)) scale(1.18) rotate(var(--rotMid, 10deg));
+      }
+      100% {
+        opacity: 0;
+        transform: translate(calc(-50% + var(--driftX, 0px)), calc(-50% - var(--riseY, 260px))) scale(0.95) rotate(var(--rotEnd, 22deg));
+      }
+    }
+
+    /* 3D Story Book Page Flip Transition */
+    .book-page-surface {
+      background: linear-gradient(155deg, #1b1116 0%, #120d11 55%, #190e14 100%);
+      border: 1px solid rgba(244, 63, 94, 0.35);
+      box-shadow:
+        inset 18px 0 28px -18px rgba(0, 0, 0, 0.9),
+        0 20px 45px -12px rgba(0, 0, 0, 0.9);
+      transform-style: preserve-3d;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.35s ease;
+    }
+
+    .book-flip-next {
+      animation: pageFlipNext 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .book-flip-prev {
+      animation: pageFlipPrev 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    @keyframes pageFlipNext {
+      0% {
+        opacity: 0.25;
+        transform: perspective(1200px) rotateY(28deg) scale(0.97);
+      }
+      100% {
+        opacity: 1;
+        transform: perspective(1200px) rotateY(0deg) scale(1);
+      }
+    }
+
+    @keyframes pageFlipPrev {
+      0% {
+        opacity: 0.25;
+        transform: perspective(1200px) rotateY(-28deg) scale(0.97);
+      }
+      100% {
+        opacity: 1;
+        transform: perspective(1200px) rotateY(0deg) scale(1);
+      }
+    }
+
+    /* Equalizer Bars for Music Player */
+    .eq-bar {
+      width: 4px;
+      border-radius: 999px;
+      background: linear-gradient(to top, #be123c, #fb7185);
+      animation: eqBounce 0.9s ease-in-out infinite;
+    }
+    .eq-bar:nth-child(2) { animation-delay: 0.15s; height: 65%; }
+    .eq-bar:nth-child(3) { animation-delay: 0.3s; height: 90%; }
+    .eq-bar:nth-child(4) { animation-delay: 0.45s; height: 55%; }
+    .eq-bar.paused { animation-play-state: paused; height: 25%; }
+
+    @keyframes eqBounce {
+      0%, 100% { height: 25%; }
+      50% { height: 100%; }
+    }
+
+    /* Subtle Background Hearts */
+    #bgParticles {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-[#07070a] text-slate-100 selection:bg-rose-600 selection:text-white">
+
+  <!-- Ambient Floating Hearts Background -->
+  <div id="bgParticles" aria-hidden="true"></div>
+
+  <!-- Kisses & Hearts Burst Layer -->
+  <div id="kissLayer" aria-hidden="true"></div>
+
+  <!-- Toast Message Box (Replaces alert) -->
+  <div
+    id="toastBox"
+    role="status"
+    aria-live="polite"
+    class="fixed top-5 left-1/2 z-[10000] hidden -translate-x-1/2 items-center gap-2.5 rounded-2xl border border-rose-500/50 bg-[#160b10]/95 px-5 py-3 text-sm font-medium text-rose-100 shadow-2xl backdrop-blur-md"
+  >
+    <span id="toastIcon">💋</span>
+    <span id="toastText">Message</span>
+  </div>
+
+  <!-- =======================================================================
+       1. SECRET ENTRY LOCK SCREEN (PASSWORD: 20260718)
+       ======================================================================= -->
+  <section
+    id="lockScreen"
+    class="fixed inset-0 z-50 flex items-center justify-center bg-[#07070a]/98 px-4 py-8 backdrop-blur-xl"
+  >
+    <div class="crimson-card relative w-full max-w-md rounded-3xl p-7 sm:p-9 text-center">
+      <div class="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl border border-rose-500/40 bg-rose-950/50 text-3xl shadow-lg shadow-rose-900/40">
+        🔐
+      </div>
+      <p class="text-xs font-semibold tracking-[0.25em] text-rose-400 uppercase">
+        For You Sudu
+      </p>
+      <h1 class="font-serif-title mt-2 text-2xl sm:text-3xl font-bold text-white">
+        Induwara &amp; Thavinsa
+      </h1>
+      <p class="mt-2 text-sm text-neutral-300">
+        Our Soul Number
+      </p>
+
+      <form id="unlockForm" class="mt-6 space-y-4">
+        <div>
+          <input
+            id="passcodeInput"
+            type="password"
+            inputmode="numeric"
+            autocomplete="off"
+            placeholder="Enter Secret Code"
+            class="w-full rounded-2xl border border-rose-500/35 bg-black/75 px-4 py-3.5 text-center text-lg font-semibold tracking-[0.3em] text-white placeholder-neutral-500 outline-none transition focus:border-rose-500 focus:ring-2 focus:ring-rose-500/30"
+          />
+        </div>
+        <p id="lockErrorMsg" class="hidden font-sinhala text-xs font-medium text-rose-400">
+          මුරපදය වැරදියි මගේ සුදු! නැවත උත්සාහ කරන්න 💔
+        </p>
+        <button
+          type="submit"
+          class="btn-crimson w-full rounded-2xl py-3.5 text-sm font-bold tracking-wide text-white uppercase"
+        >
+          Unlock Our Love Story ❤️
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- =======================================================================
+       2. MAIN LOVE STORY WEBSITE (OPENS DIRECTLY WITH AUTO KISSES)
+       ======================================================================= -->
+  <main id="mainWebsite" class="relative z-10 hidden pb-16">
+    <!-- Floating Side "Give Kiss" Button -->
+    <button
+      id="giveKissSideBtn"
+      type="button"
+      aria-label="Give Kiss"
+      class="btn-crimson fixed right-3 bottom-6 z-40 flex items-center gap-1.5 rounded-full px-4 py-3 text-xs sm:text-sm font-bold text-white shadow-2xl"
+    >
+      <span>Give Kiss</span>
+      <span class="text-base">💋</span>
+    </button>
+
+    <!-- Top Navigation Bar -->
+    <header class="sticky top-0 z-30 border-b border-rose-500/20 bg-[#07070a]/85 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3.5 sm:px-6">
+        <a href="#topHero" class="flex items-center gap-2.5 min-w-0">
+          <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-xl bg-rose-600/20 border border-rose-500/40 text-lg">
+            ❤️
+          </span>
+          <span class="font-serif-title truncate text-base sm:text-lg font-bold text-white">
+            Induwara &amp; Thavinsa
+          </span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-6 text-xs font-medium text-neutral-300">
+          <a href="#musicSection" class="transition hover:text-rose-400">Music</a>
+          <a href="#letterSection" class="transition hover:text-rose-400">Love Letter</a>
+          <a href="#storyBookSection" class="transition hover:text-rose-400">Story Book</a>
+          <a href="#gallerySection" class="transition hover:text-rose-400">Gallery</a>
+        </nav>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <button
+            id="openAdminBtn"
+            type="button"
+            class="rounded-xl border border-rose-500/45 bg-rose-950/35 px-3 py-2 text-xs font-semibold text-rose-300 transition hover:bg-rose-600 hover:text-white"
+          >
+            ⚙️ Admin
+          </button>
+          <button
+            id="sendKissTopBtn"
+            type="button"
+            class="btn-crimson flex items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-semibold text-white"
+          >
+            <span>Send a Kiss</span>
+            <span>💋</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div class="mx-auto max-w-6xl space-y-10 px-4 pt-8 sm:px-6 sm:pt-12">
+      <!-- HERO HEADER & LIVE RELATIONSHIP COUNTER -->
+      <section id="topHero" class="crimson-card relative overflow-hidden rounded-3xl p-6 sm:p-10 text-center">
+        <div class="pointer-events-none absolute -top-24 left-1/2 h-64 w-64 -translate-x-1/2 rounded-full bg-rose-600/20 blur-3xl"></div>
+
+        <span class="inline-flex items-center gap-2 rounded-full border border-rose-500/35 bg-rose-950/50 px-4 py-1 text-xs font-medium text-rose-300">
+          <span>🖤</span>
+          <span>Soulmates Forever</span>
+          <span>❤️</span>
+        </span>
+
+        <h1 class="font-serif-title mt-4 text-3xl sm:text-5xl font-bold tracking-tight text-white">
+          Induwara &amp; Thavinsa Love Story
+        </h1>
+
+        <p class="mx-auto mt-3 max-w-2xl font-sinhala text-sm sm:text-base text-neutral-300">
+          මගේ ආදරණීය <span class="font-semibold text-rose-400">සුදු</span> වෙනුවෙන් <span class="font-semibold text-rose-400">බබා</span> ලියපු ආදරණීය මතක පොත 💋
+        </p>
+
+        <!-- Live Days Counter Since 2026-07-18 -->
+        <div class="mx-auto mt-7 grid max-w-xl grid-cols-2 sm:grid-cols-4 gap-3">
+          <div class="rounded-2xl border border-rose-500/25 bg-black/60 p-3.5">
+            <div id="cntDays" class="text-2xl sm:text-3xl font-bold text-rose-400">0</div>
+            <div class="mt-0.5 text-[11px] uppercase tracking-wider text-neutral-400">Days</div>
+          </div>
+          <div class="rounded-2xl border border-rose-500/25 bg-black/60 p-3.5">
+            <div id="cntHours" class="text-2xl sm:text-3xl font-bold text-white">00</div>
+            <div class="mt-0.5 text-[11px] uppercase tracking-wider text-neutral-400">Hours</div>
+          </div>
+          <div class="rounded-2xl border border-rose-500/25 bg-black/60 p-3.5">
+            <div id="cntMinutes" class="text-2xl sm:text-3xl font-bold text-white">00</div>
+            <div class="mt-0.5 text-[11px] uppercase tracking-wider text-neutral-400">Minutes</div>
+          </div>
+          <div class="rounded-2xl border border-rose-500/25 bg-black/60 p-3.5">
+            <div id="cntSeconds" class="text-2xl sm:text-3xl font-bold text-rose-400">00</div>
+            <div class="mt-0.5 text-[11px] uppercase tracking-wider text-neutral-400">Seconds</div>
+          </div>
+        </div>
+        <p class="mt-3 text-[11px] text-neutral-400">
+          Together since <span class="font-semibold text-rose-300">2026.07.18</span>
+        </p>
+      </section>
+
+      <!-- COUPLE PROFILES (THAVINSA / SUDU & INDUWARA / BABA) -->
+      <section aria-label="Couple Profiles" class="grid grid-cols-1 gap-6 md:grid-cols-2">
+        <!-- Girl Card: Thavinsa (Sudu) -->
+        <div class="crimson-card group relative overflow-hidden rounded-3xl p-6 text-center">
+          <div class="pointer-events-none absolute -top-12 -left-12 h-36 w-36 rounded-full bg-rose-600/15 blur-2xl"></div>
+          <div class="relative mx-auto h-40 w-40 sm:h-44 sm:w-44">
+            <div class="absolute inset-0 animate-pulse rounded-full bg-gradient-to-tr from-rose-600 to-rose-400 opacity-55 blur-md"></div>
+            <img
+              id="girlPhotoImg"
+              src="WhatsApp Image 2026-12-12 at 12.09.49 AM.jpeg"
+              alt="Thavinsa (Sudu)"
+              onerror="this.src='https://placehold.co/300x300/18080e/fb7185?text=Sudu'"
+              class="relative h-full w-full rounded-full border-2 border-rose-500 object-cover object-top shadow-xl"
+            />
+            <span class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 rounded-full border border-rose-500/70 bg-[#0d0d12] px-4 py-0.5 text-xs font-semibold text-rose-400 shadow">
+              👸 Sudu
+            </span>
+          </div>
+          <h2 class="font-serif-title mt-6 text-2xl font-bold text-white">
+            Thavinsa
+          </h2>
+          <div class="mt-2 inline-flex items-center gap-2 rounded-xl border border-rose-500/25 bg-black/55 px-4 py-1.5 text-xs text-neutral-300">
+            <span>🎂 Birthday:</span>
+            <span id="girlBdayText" class="font-semibold text-rose-400">2009.05.28</span>
+          </div>
+        </div>
+
+        <!-- Boy Card: Induwara (Baba) -->
+        <div class="crimson-card group relative overflow-hidden rounded-3xl p-6 text-center">
+          <div class="pointer-events-none absolute -top-12 -right-12 h-36 w-36 rounded-full bg-rose-600/15 blur-2xl"></div>
+          <div class="relative mx-auto h-40 w-40 sm:h-44 sm:w-44">
+            <div class="absolute inset-0 animate-pulse rounded-full bg-gradient-to-tr from-rose-600 to-rose-400 opacity-55 blur-md"></div>
+            <img
+              id="boyPhotoImg"
+              src="WhatsApp Image 2026-12-12 at 12.09.50 AM.jpeg"
+              alt="Induwara (Baba)"
+              onerror="this.src='https://placehold.co/300x300/18080e/fb7185?text=Baba'"
+              class="relative h-full w-full rounded-full border-2 border-rose-500 object-cover object-top shadow-xl"
+            />
+            <span class="absolute -bottom-2.5 left-1/2 -translate-x-1/2 rounded-full border border-rose-500/70 bg-[#0d0d12] px-4 py-0.5 text-xs font-semibold text-rose-400 shadow">
+              👑 Baba
+            </span>
+          </div>
+          <h2 class="font-serif-title mt-6 text-2xl font-bold text-white">
+            Induwara
+          </h2>
+          <div class="mt-2 inline-flex items-center gap-2 rounded-xl border border-rose-500/25 bg-black/55 px-4 py-1.5 text-xs text-neutral-300">
+            <span>🎂 Birthday:</span>
+            <span id="boyBdayText" class="font-semibold text-rose-400">2009.07.22</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           4. ROMANTIC MUSIC PLAYER (SUPPORTS LARGE AUDIO FILES VIA INDEXEDDB)
+           ===================================================================== -->
+      <section id="musicSection" class="crimson-card rounded-3xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-rose-500/20 pb-4">
+          <div>
+            <span class="text-[11px] font-bold tracking-widest text-rose-400 uppercase">Our Soundtrack</span>
+            <h2 class="font-serif-title text-2xl font-bold text-white">🎵 Romantic Music Player</h2>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-2">
+            <label
+              for="audioFileInput"
+              class="btn-crimson cursor-pointer rounded-xl px-4 py-2 text-xs font-semibold text-white"
+            >
+              + Add Song (Large MP3 / Audio)
+            </label>
+            <input
+              id="audioFileInput"
+              type="file"
+              accept="audio/*,.mp3,.m4a,.wav,.ogg,.aac,.flac"
+              multiple
+              class="hidden"
+            />
+          </div>
+        </div>
+
+        <!-- Drag & Drop Zone for Large Audio Files -->
+        <div
+          id="audioDropZone"
+          class="mt-5 rounded-2xl border border-dashed border-rose-500/40 bg-black/45 p-4 text-center transition hover:border-rose-400 hover:bg-rose-950/20"
+        >
+          <p class="font-sinhala text-xs sm:text-sm text-neutral-300">
+            ලොකු MP3 / Audio files (50MB–100MB+) මෙතනට Drag &amp; Drop කරන්න හෝ උඩ Button එකෙන් තෝරන්න
+          </p>
+        </div>
+
+        <!-- Active Player Bar -->
+        <div class="mt-5 rounded-2xl border border-rose-500/25 bg-[#0b0b10]/90 p-4 sm:p-5">
+          <div class="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+            <div class="flex items-center gap-3.5 min-w-0">
+              <div class="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl border border-rose-500/35 bg-rose-950/50">
+                <div class="flex h-6 items-end gap-1">
+                  <span class="eq-bar paused h-2"></span>
+                  <span class="eq-bar paused h-4"></span>
+                  <span class="eq-bar paused h-5"></span>
+                  <span class="eq-bar paused h-3"></span>
+                </div>
+              </div>
+              <div class="min-w-0">
+                <div id="currentSongTitle" class="truncate text-sm sm:text-base font-bold text-white">
+                  No Song Selected
+                </div>
+                <div id="currentSongArtist" class="truncate font-sinhala text-xs text-rose-300">
+                  ඔයා කැමති සින්දු ටික මෙතනින් Add කරන්න ❤️
+                </div>
+              </div>
+            </div>
+
+            <!-- Transport Controls -->
+            <div class="flex items-center justify-center gap-2.5 shrink-0">
+              <button
+                id="prevSongBtn"
+                type="button"
+                aria-label="Previous Song"
+                class="flex h-10 w-10 items-center justify-center rounded-xl border border-rose-500/30 bg-black/60 text-sm text-white transition hover:border-rose-500 hover:bg-rose-950/60"
+              >
+                ⏮
+              </button>
+              <button
+                id="playPauseBtn"
+                type="button"
+                aria-label="Play or Pause"
+                class="btn-crimson flex h-11 w-11 items-center justify-center rounded-xl text-base font-bold text-white"
+              >
+                ▶
+              </button>
+              <button
+                id="nextSongBtn"
+                type="button"
+                aria-label="Next Song"
+                class="flex h-10 w-10 items-center justify-center rounded-xl border border-rose-500/30 bg-black/60 text-sm text-white transition hover:border-rose-500 hover:bg-rose-950/60"
+              >
+                ⏭
+              </button>
+            </div>
+          </div>
+
+          <!-- Progress Scrubber -->
+          <div class="mt-4 flex items-center gap-3 text-[11px] text-neutral-400">
+            <span id="songCurrentTime" class="w-10 text-right font-mono">0:00</span>
+            <input
+              id="songSeekSlider"
+              type="range"
+              min="0"
+              max="100"
+              value="0"
+              step="0.1"
+              class="h-2 w-full cursor-pointer accent-rose-500"
+            />
+            <span id="songDurationTime" class="w-10 font-mono">0:00</span>
+          </div>
+
+          <!-- Volume Bar -->
+          <div class="mt-3 flex items-center justify-end gap-2 text-xs text-neutral-400">
+            <span>🔊</span>
+            <input
+              id="volumeSlider"
+              type="range"
+              min="0"
+              max="1"
+              step="0.02"
+              value="0.85"
+              class="h-1.5 w-28 cursor-pointer accent-rose-500"
+            />
+          </div>
+        </div>
+
+        <!-- Playlist Container -->
+        <div id="playlistContainer" class="mt-5 space-y-2">
+          <!-- Populated dynamically -->
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           5. SINHALA LOVE LETTER SECTION
+           ===================================================================== -->
+      <section id="letterSection" class="crimson-card relative overflow-hidden rounded-3xl p-6 sm:p-10">
+        <div class="pointer-events-none absolute -right-16 -bottom-16 h-56 w-56 rounded-full bg-rose-600/15 blur-3xl"></div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-rose-500/20 pb-4">
+          <div>
+            <span class="text-[11px] font-bold tracking-widest text-rose-400 uppercase">From Baba's Heart</span>
+            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-white">💌 Love Letter for Sudu</h2>
+          </div>
+          <span class="rounded-full border border-rose-500/35 bg-rose-950/45 px-3.5 py-1 text-xs font-medium text-rose-300">
+            For Thavinsa ❤️
+          </span>
+        </div>
+
+        <div id="loveLetterBody" class="mt-6 space-y-5 font-sinhala text-sm sm:text-base leading-8 text-neutral-200">
+          <p class="font-sinhala">
+            ඔයා මගේ ජීවිතේට ආපු දවසේ ඉඳන් මගේ මුළු ලෝකෙම ලස්සන වුණා. ඔයා හිනාවෙද්දී මගේ හිත පිරිලා යනවා. මොනවා වුණත් මම හැමදාම ඔයාගේ ළඟින්ම ඉන්නවා මගේ පණ.
+          </p>
+          <p class="font-sinhala">
+            ඔයා තමයි මගේ ආසම පණිවිඩය, මගේ සතුටුම සිතුවිල්ල, වගේම මගේ සදාකාලික නවාතැන. කොච්චර දවස් ගෙවිලා ගියත්, ඔයා ගැන මගේ හිතේ තියෙන ආදරේ තත්පරයක් ගාණේ තව තවත් වැඩි වෙනවා විතරයි.
+          </p>
+          <p class="font-sinhala">
+            හැමදාම මගේ ළඟින්ම ඉන්න මගේ සුදු... මම ඔයාට ගොඩක් ආදරෙයි!
+          </p>
+        </div>
+
+        <div class="mt-7 flex items-center justify-between border-t border-rose-500/15 pt-4 text-xs text-rose-300">
+          <span class="font-sinhala">සදාකාලික ආදරයෙන් — ඔයාගේ බබා (Induwara)</span>
+          <span>💋 ❤️</span>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           6. INTERACTIVE STORY BOOK (READ LIKE A BOOK + ADD NEW PAGES)
+           ===================================================================== -->
+      <section id="storyBookSection" class="crimson-card rounded-3xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-rose-500/20 pb-4">
+          <div>
+            <span class="text-[11px] font-bold tracking-widest text-rose-400 uppercase">Flip The Pages</span>
+            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-white">📖 Our Story Book</h2>
+          </div>
+
+          <button
+            id="toggleAddPageBoxBtn"
+            type="button"
+            class="btn-crimson rounded-xl px-4 py-2 text-xs font-semibold text-white"
+          >
+            + අලුත් පිටුවක් ලියන්න
+          </button>
+        </div>
+
+        <!-- Inline Quick Add Page Box -->
+        <div id="quickAddPageBox" class="mt-5 hidden rounded-2xl border border-rose-500/35 bg-black/65 p-4 sm:p-5 space-y-3">
+          <h3 class="font-sinhala text-sm font-bold text-rose-300">පොතට අලුත් පිටුවක් එකතු කරන්න</h3>
+          <div class="grid grid-cols-1 gap-3 sm:grid-cols-3">
+            <input
+              id="quickPageTitleInput"
+              type="text"
+              placeholder="පිටුවේ මාතෘකාව (Title)"
+              class="sm:col-span-2 rounded-xl border border-neutral-800 bg-[#121218] px-3.5 py-2.5 font-sinhala text-xs text-white outline-none focus:border-rose-500"
+            />
+            <input
+              id="quickPageYearInput"
+              type="text"
+              placeholder="අවුරුද්ද / දිනය (e.g. 2026)"
+              class="rounded-xl border border-neutral-800 bg-[#121218] px-3.5 py-2.5 text-xs text-white outline-none focus:border-rose-500"
+            />
+          </div>
+          <textarea
+            id="quickPageTextInput"
+            rows="3"
+            placeholder="මෙතන කතාව ලියන්න..."
+            class="w-full rounded-xl border border-neutral-800 bg-[#121218] p-3.5 font-sinhala text-xs sm:text-sm text-white outline-none focus:border-rose-500"
+          ></textarea>
+          <div class="flex justify-end gap-2">
+            <button
+              id="cancelQuickPageBtn"
+              type="button"
+              class="rounded-xl border border-neutral-700 bg-neutral-900 px-4 py-2 text-xs font-semibold text-neutral-300 hover:text-white"
+            >
+              Cancel
+            </button>
+            <button
+              id="saveQuickPageBtn"
+              type="button"
+              class="btn-crimson rounded-xl px-5 py-2 text-xs font-semibold text-white"
+            >
+              Save Page 📖
+            </button>
+          </div>
+        </div>
+
+        <!-- Book Reader Viewport -->
+        <div id="storyBookViewport" class="mt-6">
+          <div id="storyBookPageCard" class="book-page-surface relative min-h-[260px] rounded-3xl p-6 sm:p-9">
+            <div class="flex items-center justify-between gap-2 text-xs text-rose-300/90">
+              <span id="bookPageTag" class="rounded-full border border-rose-500/35 bg-rose-950/50 px-3 py-1 font-semibold">
+                2026
+              </span>
+              <span id="bookPageCounter" class="font-mono text-xs text-neutral-400">
+                Page 1 / 1
+              </span>
+            </div>
+
+            <h3 id="bookPageTitle" class="font-serif-title mt-5 text-xl sm:text-2xl font-bold text-white">
+              Title
+            </h3>
+
+            <p id="bookPageContent" class="mt-4 whitespace-pre-line font-sinhala text-sm sm:text-base leading-8 text-neutral-200">
+              Story text...
+            </p>
+          </div>
+
+          <!-- Book Navigation Controls -->
+          <div class="mt-5 flex items-center justify-between gap-3">
+            <button
+              id="prevBookPageBtn"
+              type="button"
+              class="rounded-xl border border-rose-500/35 bg-black/65 px-4 py-2.5 text-xs sm:text-sm font-semibold text-white transition hover:border-rose-500 hover:bg-rose-950/50 disabled:opacity-40"
+            >
+              ← Previous Page
+            </button>
+
+            <div id="bookPageDots" class="flex flex-wrap items-center justify-center gap-1.5">
+              <!-- Dots populated dynamically -->
+            </div>
+
+            <button
+              id="nextBookPageBtn"
+              type="button"
+              class="btn-crimson rounded-xl px-4 py-2.5 text-xs sm:text-sm font-semibold text-white transition disabled:opacity-40"
+            >
+              Next Page →
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           7. YEAR-ONLY PHOTO GALLERY SECTION
+           ===================================================================== -->
+      <section id="gallerySection" class="crimson-card rounded-3xl p-6 sm:p-8">
+        <div class="flex flex-wrap items-center justify-between gap-4 border-b border-rose-500/20 pb-4">
+          <div>
+            <span class="text-[11px] font-bold tracking-widest text-rose-400 uppercase">Memories By Year</span>
+            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-white">📸 Photo Gallery</h2>
+          </div>
+
+          <label
+            for="galleryPhotoInput"
+            class="btn-crimson cursor-pointer rounded-xl px-4 py-2 text-xs font-semibold text-white"
+          >
+            + Add Photos
+          </label>
+          <input
+            id="galleryPhotoInput"
+            type="file"
+            accept="image/*"
+            multiple
+            class="hidden"
+          />
+        </div>
+
+        <!-- Year Filter Pills -->
+        <div id="galleryYearFilters" class="mt-5 flex flex-wrap items-center gap-2">
+          <!-- Populated dynamically -->
+        </div>
+
+        <!-- Photos Grid (Displays ONLY the Year badge) -->
+        <div id="galleryGrid" class="mt-6 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4">
+          <!-- Populated dynamically -->
+        </div>
+      </section>
+
+      <!-- =====================================================================
+           7B. MESSAGE TO BABA SECTION (WRITE A LETTER LIKE A NOTE)
+           ===================================================================== -->
+      <section id="messageToBabaSection" class="crimson-card relative overflow-hidden rounded-3xl p-6 sm:p-8">
+        <div class="pointer-events-none absolute -left-16 -bottom-16 h-52 w-52 rounded-full bg-rose-600/15 blur-3xl"></div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 border-b border-rose-500/20 pb-4">
+          <div>
+            <span class="text-[11px] font-bold tracking-widest text-rose-400 uppercase">From Sudu To Baba</span>
+            <h2 class="font-serif-title text-2xl sm:text-3xl font-bold text-white">✉️ ඔයාගේ බබාට පණිවිඩ එවන්න</h2>
+          </div>
+          <span class="rounded-full border border-rose-500/35 bg-rose-950/45 px-3.5 py-1 font-sinhala text-xs font-medium text-rose-300">
+            ලියුමක් වගේ ලියන්න ❤️
+          </span>
+        </div>
+
+        <div class="mt-5 rounded-2xl border border-rose-500/25 bg-[#0b0b10]/90 p-4 sm:p-6 space-y-4">
+          <div class="flex items-center justify-between text-xs text-rose-300/90">
+            <span class="font-sinhala">ආදරණීය බබාට,</span>
+            <span id="babaNoteStatus" class="font-sinhala text-[11px] text-neutral-400">Draft ready</span>
+          </div>
+
+          <textarea
+            id="babaNoteTextarea"
+            rows="5"
+            placeholder="නිකම් ලියුමක් ලියනවා වගේ ඔයාගේ බබාට කියන්න තියෙන හැමදේම මෙතන ලියන්න... ❤️"
+            class="w-full rounded-2xl border border-rose-500/25 bg-[#121218] p-4 font-sinhala text-sm sm:text-base leading-8 text-neutral-100 placeholder-neutral-500 outline-none transition focus:border-rose-500"
+          ></textarea>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-1">
+            <button
+              id="clearBabaNoteBtn"
+              type="button"
+              class="rounded-xl border border-neutral-800 bg-black/60 px-4 py-2 text-xs font-semibold text-neutral-400 transition hover:border-rose-500/40 hover:text-white"
+            >
+              Clear
+            </button>
+
+            <div class="flex flex-wrap items-center gap-2.5">
+              <button
+                id="copyBabaNoteBtn"
+                type="button"
+                class="rounded-xl border border-rose-500/40 bg-rose-950/35 px-4 py-2 text-xs font-semibold text-rose-200 transition hover:bg-rose-900/50"
+              >
+                📋 Copy Letter
+              </button>
+              <button
+                id="sendBabaNoteBtn"
+                type="button"
+                class="btn-crimson flex items-center gap-1.5 rounded-xl px-5 py-2 text-xs font-bold text-white"
+              >
+                <span>Send to Baba</span>
+                <span>💋</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="mt-14 border-t border-rose-500/20 py-8 text-center text-xs text-neutral-500">
+      <p>
+        Made with infinite love by <span class="font-semibold text-rose-400">Baba (Induwara)</span> for
+        <span class="font-semibold text-rose-400">Sudu (Thavinsa)</span> ❤️
+      </p>
+      <button
+        id="footerAdminBtn"
+        type="button"
+        class="mt-3 inline-flex items-center gap-1 rounded-xl border border-rose-500/25 bg-[#121218] px-3.5 py-1.5 text-[11px] font-medium text-neutral-400 transition hover:border-rose-500 hover:text-rose-300"
+      >
+        <span>⚙️ Admin Panel</span>
+      </button>
+    </footer>
+  </main>
+
+  <!-- =======================================================================
+       8. ADMIN PANEL MODAL (PROTECTED BY PASSCODE: 20260718)
+       ======================================================================= -->
+  <div id="adminModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/90 p-3 sm:p-5 backdrop-blur-md overflow-y-auto">
+    <div class="crimson-card relative my-auto w-full max-w-2xl rounded-3xl p-5 sm:p-7 max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between border-b border-rose-500/25 pb-3.5">
+        <div>
+          <span class="text-[10px] font-bold tracking-widest text-rose-400 uppercase">Baba Control Center</span>
+          <h2 class="font-serif-title text-xl font-bold text-white">⚙️ Admin Panel</h2>
+        </div>
+        <button
+          id="closeAdminModalBtn"
+          type="button"
+          class="rounded-xl border border-neutral-700 bg-neutral-900 px-3 py-1.5 text-xs font-semibold text-neutral-300 hover:border-rose-500 hover:text-white"
+        >
+          ✕ Close
+        </button>
+      </div>
+
+      <!-- Step A: Admin Password Gate -->
+      <div id="adminAuthBox" class="py-8 text-center space-y-4">
+        <p class="font-sinhala text-sm text-neutral-300">
+          Admin Panel එකට යන්න මුරපදය ඇතුළත් කරන්න (20260718)
+        </p>
+        <input
+          id="adminPassInput"
+          type="password"
+          inputmode="numeric"
+          placeholder="Enter Admin Password"
+          class="mx-auto block w-full max-w-xs rounded-2xl border border-rose-500/40 bg-black/80 px-4 py-3 text-center text-base tracking-[0.22em] text-white outline-none focus:border-rose-500"
+        />
+        <p id="adminAuthError" class="hidden text-xs font-medium text-rose-400">
+          වැරදි Admin මුරපදයක්! 💔
+        </p>
+        <button
+          id="adminLoginBtn"
+          type="button"
+          class="btn-crimson rounded-2xl px-6 py-2.5 text-xs font-bold text-white uppercase tracking-wider"
+        >
+          Unlock Admin Panel
+        </button>
+      </div>
+
+      <!-- Step B: Unlocked Admin Dashboard -->
+      <div id="adminDashboardBox" class="hidden mt-5 space-y-6">
+        <!-- 1. Couple Profile Photos & Birthdays -->
+        <div class="rounded-2xl border border-rose-500/25 bg-black/55 p-4 space-y-3">
+          <h3 class="text-sm font-bold text-rose-400">💑 Couple Profiles &amp; Birthdays</h3>
+          <div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
+            <div class="space-y-2 rounded-xl border border-neutral-800 bg-[#121218] p-3">
+              <p class="text-xs font-semibold text-white">👸 Thavinsa (Sudu)</p>
+              <label class="block text-[10px] text-neutral-400">Birthday</label>
+              <input
+                id="adminGirlBdayInput"
+                type="text"
+                value="2009.05.28"
+                class="w-full rounded-lg border border-neutral-800 bg-black/70 px-2.5 py-1.5 text-xs text-white outline-none focus:border-rose-500"
+              />
+              <label class="block text-[10px] text-neutral-400">Change Sudu's Photo</label>
+              <input
+                id="adminGirlPhotoInput"
+                type="file"
+                accept="image/*"
+                class="block w-full text-[11px] text-neutral-300 file:mr-2 file:rounded-lg file:border-0 file:bg-rose-600 file:px-2.5 py-1 file:text-[11px] file:font-semibold file:text-white"
+              />
+            </div>
+
+            <div class="space-y-2 rounded-xl border border-neutral-800 bg-[#121218] p-3">
+              <p class="text-xs font-semibold text-white">👑 Induwara (Baba)</p>
+              <label class="block text-[10px] text-neutral-400">Birthday</label>
+              <input
+                id="adminBoyBdayInput"
+                type="text"
+                value="2009.07.22"
+                class="w-full rounded-lg border border-neutral-800 bg-black/70 px-2.5 py-1.5 text-xs text-white outline-none focus:border-rose-500"
+              />
+              <label class="block text-[10px] text-neutral-400">Change Baba's Photo</label>
+              <input
+                id="adminBoyPhotoInput"
+                type="file"
+                accept="image/*"
+                class="block w-full text-[11px] text-neutral-300 file:mr-2 file:rounded-lg file:border-0 file:bg-rose-600 file:px-2.5 py-1 file:text-[11px] file:font-semibold file:text-white"
+              />
+            </div>
+          </div>
+          <button
+            id="saveCoupleAdminBtn"
+            type="button"
+            class="btn-crimson rounded-xl px-4 py-2 text-xs font-semibold text-white"
+          >
+            Save Profiles ❤️
+          </button>
+        </div>
+
+        <!-- 2. Story Book Pages Manager -->
+        <div class="rounded-2xl border border-rose-500/25 bg-black/55 p-4 space-y-3">
+          <h3 class="text-sm font-bold text-rose-400">📖 Story Book Pages (Edit / Add / Delete)</h3>
+          <div id="adminChaptersList" class="space-y-2 max-h-48 overflow-y-auto pr-1">
+            <!-- Populated via JS -->
+          </div>
+          <div class="grid grid-cols-1 gap-2 pt-2 border-t border-neutral-800 sm:grid-cols-3">
+            <input
+              id="adminNewChapTitle"
+              type="text"
+              placeholder="Page Title (Sinhala)"
+              class="rounded-xl border border-neutral-800 bg-[#121218] px-3 py-2 text-xs text-white outline-none focus:border-rose-500"
+            />
+            <input
+              id="adminNewChapDate"
+              type="text"
+              placeholder="Year / Tag (e.g. 2026)"
+              class="rounded-xl border border-neutral-800 bg-[#121218] px-3 py-2 text-xs text-white outline-none focus:border-rose-500"
+            />
+            <button
+              id="adminAddChapBtn"
+              type="button"
+              class="btn-crimson rounded-xl px-3 py-2 text-xs font-semibold text-white"
+            >
+              + Add Page
+            </button>
+          </div>
+          <textarea
+            id="adminNewChapText"
+            rows="2"
+            placeholder="Write the story page text in Sinhala..."
+            class="w-full rounded-xl border border-neutral-800 bg-[#121218] px-3 py-2 text-xs text-white outline-none focus:border-rose-500"
+          ></textarea>
+        </div>
+
+        <!-- 3. Love Letter Editor -->
+        <div class="rounded-2xl border border-rose-500/25 bg-black/55 p-4 space-y-3">
+          <h3 class="text-sm font-bold text-rose-400">💌 Edit Love Letter (Sinhala)</h3>
+          <textarea
+            id="adminLoveLetterText"
+            rows="6"
+            class="w-full rounded-xl border border-neutral-800 bg-[#121218] p-3 font-sinhala text-xs leading-relaxed text-neutral-200 outline-none focus:border-rose-500"
+          ></textarea>
+          <button
+            id="saveLoveLetterAdminBtn"
+            type="button"
+            class="btn-crimson rounded-xl px-4 py-2 text-xs font-semibold text-white"
+          >
+            Save Love Letter ❤️
+          </button>
+        </div>
+
+        <!-- 4. Gallery Photos Manager -->
+        <div class="rounded-2xl border border-rose-500/25 bg-black/55 p-4 space-y-3">
+          <h3 class="text-sm font-bold text-rose-400">📸 Gallery Photos Manager</h3>
+          <div id="adminPhotosList" class="grid grid-cols-2 gap-2.5 sm:grid-cols-4 max-h-52 overflow-y-auto pr-1">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <!-- 5. Reset Custom Data -->
+        <div class="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-red-500/25 bg-red-950/15 p-4">
+          <div>
+            <p class="text-xs font-bold text-red-300">Reset Added Songs / Pages / Photos</p>
+            <p class="text-[10px] text-neutral-400">Clears custom browser storage and restores defaults</p>
+          </div>
+          <button
+            id="resetAllCustomDataBtn"
+            type="button"
+            class="rounded-xl border border-red-500/50 bg-red-950/60 px-3.5 py-2 text-xs font-semibold text-red-200 hover:bg-red-600 hover:text-white"
+          >
+            Reset Data
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       9. FULLSCREEN PHOTO LIGHTBOX
+       ======================================================================= -->
+  <div id="photoLightbox" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/92 p-4 backdrop-blur-md">
+    <button
+      id="closeLightboxBtn"
+      type="button"
+      class="absolute top-5 right-5 rounded-full border border-rose-500/40 bg-black/75 px-4 py-2 text-xs font-semibold text-white hover:bg-rose-600"
+    >
+      ✕ Close
+    </button>
+    <div class="max-w-3xl text-center">
+      <img
+        id="lightboxImg"
+        src=""
+        alt="Gallery Memory"
+        class="max-h-[78vh] w-auto max-w-full rounded-2xl border border-rose-500/35 object-contain shadow-2xl"
+      />
+      <p id="lightboxYearBadge" class="mt-3 inline-block rounded-full border border-rose-500/40 bg-rose-950/60 px-4 py-1 text-xs font-bold text-rose-300">
+        2026
+      </p>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       10. APPLICATION SCRIPT (LOCK, GIFT KISSES, MUSIC, BOOK, GALLERY, ADMIN)
+       ======================================================================= -->
+  <script>
+    "use strict";
+
+    // Secret passcode for unlocking the website & Admin Panel
+    const SECRET_PASSCODE = "20260718";
+
+    // Anniversary start date for live counter
+    const ANNIVERSARY_START = new Date("2026-07-18T00:00:00");
+
+    // Default Story Book Pages (Sinhala)
+    const DEFAULT_CHAPTERS = [
+      {
+        id: "chap_1",
+        pageNum: 1,
+        title: "පළමු පිටුව — අපේ ආදරයේ ආරම්භය",
+        dateTag: "2026",
+        text: "ඔයා මගේ ජීවිතේට ආපු දවසේ ඉඳන් මගේ මුළු ලෝකෙම ලස්සන වුණා මගේ සුදු. හැම දවසක්ම ඔයා එක්ක ගෙවද්දී හිතට පුදුම සතුටක් දැනෙනවා."
+      },
+      {
+        id: "chap_2",
+        pageNum: 2,
+        title: "දෙවැනි පිටුව — ඔයාගේ ලස්සන හිනාව",
+        dateTag: "2026",
+        text: "ඔයා හිනාවෙද්දී මගේ හිත පිරිලා යනවා. මොන තරම් මහන්සියක් තිබුණත්, ඔයාගේ එක වචනයකින්, එක හිනාවකින් ඒ හැමදේම අමතක වෙලා යනවා."
+      },
+      {
+        id: "chap_3",
+        pageNum: 3,
+        title: "තුන්වැනි පිටුව — හැමදාම ඔයා ළඟින්",
+        dateTag: "2026",
+        text: "මොනවා වුණත් මම හැමදාම ඔයාගේ ළඟින්ම ඉන්නවා මගේ පණ. ඔයා තමයි මගේ සදාකාලික නවාතැන. හැමදාම මගේ ළඟින්ම ඉන්න මගේ සුදු!"
+      }
+    ];
+
+    // Default Gallery Photos (Year-only display)
+    const DEFAULT_PHOTOS = [
+      { id: "p_1", year: "2026", url: "WhatsApp Image 2026-12-12 at 12.09.49 AM.jpeg" },
+      { id: "p_2", year: "2026", url: "WhatsApp Image 2026-12-12 at 12.09.50 AM.jpeg" },
+      { id: "p_3", year: "2026", url: "WhatsApp Image 2026-12-11 at 11.43.03 PM.jpeg" },
+      { id: "p_4", year: "2026", url: "WhatsApp Image 2026-12-11 at 11.43.04 PM.jpeg" },
+      { id: "p_5", year: "2026", url: "WhatsApp Image 2026-12-11 at 11.43.04 PM (1).jpeg" },
+      { id: "p_6", year: "2026", url: "WhatsApp Image 2026-12-11 at 11.43.05 PM.jpeg" },
+      { id: "p_7", year: "2026", url: "WhatsApp Image 2026-12-11 at 11.43.05 PM (1).jpeg" }
+    ];
+
+    // Application State
+    let chapters = [...DEFAULT_CHAPTERS];
+    let galleryPhotos = [...DEFAULT_PHOTOS];
+    let playlist = [];
+    let currentSongIndex = 0;
+    let isPlaying = false;
+    let currentBookPage = 0;
+    let selectedGalleryYear = "ALL";
+    let activeObjectUrls = [];
+
+    // Audio Element for Custom / Large Audio Files
+    const htmlAudio = new Audio();
+    htmlAudio.preload = "metadata";
+    htmlAudio.volume = 0.85;
+
+    // =========================================================================
+    // LOCK SCREEN & DIRECT ENTRY WITH AUTO KISSES
+    // =========================================================================
+    const lockScreen = document.getElementById("lockScreen");
+    const mainWebsite = document.getElementById("mainWebsite");
+
+    function triggerAutoKissShower(totalKisses = 48) {
+      const waves = 3;
+      const perWave = Math.max(10, Math.ceil(totalKisses / waves));
+      for (let w = 0; w < waves; w++) {
+        setTimeout(() => {
+          const x = window.innerWidth * (0.2 + Math.random() * 0.6);
+          const y = window.innerHeight * (0.35 + Math.random() * 0.35);
+          spawnKissBurst(x, y, perWave);
+        }, w * 260);
+      }
+    }
+
+    document.getElementById("unlockForm").addEventListener("submit", (e) => {
+      e.preventDefault();
+      const entered = document.getElementById("passcodeInput").value.trim();
+      const errEl = document.getElementById("lockErrorMsg");
+
+      if (entered === SECRET_PASSCODE) {
+        errEl.classList.add("hidden");
+        lockScreen.classList.add("hidden");
+        mainWebsite.classList.remove("hidden");
+        triggerAutoKissShower(54);
+        if (playlist.length > 0) {
+          playSongAtIndex(currentSongIndex);
+        }
+      } else {
+        errEl.classList.remove("hidden");
+      }
+    });
+
+    // Side & Top "Give Kiss" Buttons
+    document.getElementById("giveKissSideBtn").addEventListener("click", (e) => {
+      spawnKissBurst(e.clientX, e.clientY, 28);
+      showToast("Kiss given to Sudu! 💋", "💋");
+    });
+
+    // Top "Send a Kiss" Button
+    document.getElementById("sendKissTopBtn").addEventListener("click", (e) => {
+      spawnKissBurst(e.clientX, e.clientY, 24);
+      showToast("Kiss sent to Sudu! 💋", "💋");
+    });
+
+    // =========================================================================
+    // LIVE RELATIONSHIP TIMER
+    // =========================================================================
+    function updateLiveCounter() {
+      const now = new Date();
+      let diffMs = now.getTime() - ANNIVERSARY_START.getTime();
+      if (diffMs < 0) diffMs = 0;
+
+      const totalSeconds = Math.floor(diffMs / 1000);
+      const days = Math.floor(totalSeconds / 86400);
+      const hours = Math.floor((totalSeconds % 86400) / 3600);
+      const minutes = Math.floor((totalSeconds % 3600) / 60);
+      const seconds = totalSeconds % 60;
+
+      document.getElementById("cntDays").textContent = String(days);
+      document.getElementById("cntHours").textContent = String(hours).padStart(2, "0");
+      document.getElementById("cntMinutes").textContent = String(minutes).padStart(2, "0");
+      document.getElementById("cntSeconds").textContent = String(seconds).padStart(2, "0");
+    }
+    updateLiveCounter();
+    setInterval(updateLiveCounter, 1000);
+
+    // =========================================================================
+    // INDEXEDDB STORAGE FOR LARGE AUDIO FILES, STORY PAGES, PHOTOS & SETTINGS
+    // =========================================================================
+    const DB_NAME = "InduwaraThavinsaLoveDB";
+    const DB_VERSION = 1;
+    let idb = null;
+
+    function openLoveDB() {
+      return new Promise((resolve, reject) => {
+        if (idb) return resolve(idb);
+        const req = indexedDB.open(DB_NAME, DB_VERSION);
+        req.onupgradeneeded = (e) => {
+          const db = e.target.result;
+          if (!db.objectStoreNames.contains("songs")) {
+            db.createObjectStore("songs", { keyPath: "id" });
+          }
+          if (!db.objectStoreNames.contains("chapters")) {
+            db.createObjectStore("chapters", { keyPath: "id" });
+          }
+          if (!db.objectStoreNames.contains("photos")) {
+            db.createObjectStore("photos", { keyPath: "id" });
+          }
+          if (!db.objectStoreNames.contains("settings")) {
+            db.createObjectStore("settings", { keyPath: "key" });
+          }
+        };
+        req.onsuccess = (e) => {
+          idb = e.target.result;
+          resolve(idb);
+        };
+        req.onerror = () => reject(req.error);
+      });
+    }
+
+    function dbPut(storeName, value) {
+      return new Promise((resolve) => {
+        if (!idb) return resolve();
+        const tx = idb.transaction(storeName, "readwrite");
+        const store = tx.objectStore(storeName);
+        const req = store.put(value);
+        req.onsuccess = () => resolve();
+        req.onerror = () => resolve();
+      });
+    }
+
+    function dbGetAll(storeName) {
+      return new Promise((resolve) => {
+        if (!idb) return resolve([]);
+        const tx = idb.transaction(storeName, "readonly");
+        const store = tx.objectStore(storeName);
+        const req = store.getAll();
+        req.onsuccess = () => resolve(req.result || []);
+        req.onerror = () => resolve([]);
+      });
+    }
+
+    function dbDelete(storeName, id) {
+      return new Promise((resolve) => {
+        if (!idb) return resolve();
+        const tx = idb.transaction(storeName, "readwrite");
+        const store = tx.objectStore(storeName);
+        const req = store.delete(id);
+        req.onsuccess = () => resolve();
+        req.onerror = () => resolve();
+      });
+    }
+
+    function dbClear(storeName) {
+      return new Promise((resolve) => {
+        if (!idb) return resolve();
+        const tx = idb.transaction(storeName, "readwrite");
+        const store = tx.objectStore(storeName);
+        const req = store.clear();
+        req.onsuccess = () => resolve();
+        req.onerror = () => resolve();
+      });
+    }
+
+    // =========================================================================
+    // ROMANTIC MUSIC PLAYER LOGIC (EMPTY BY DEFAULT, LARGE FILE READY)
+    // =========================================================================
+    function formatTime(sec) {
+      if (!Number.isFinite(sec) || sec < 0) return "0:00";
+      const mins = Math.floor(sec / 60);
+      const secs = Math.floor(sec % 60);
+      return `${mins}:${String(secs).padStart(2, "0")}`;
+    }
+
+    function setEqualizerActive(active) {
+      document.querySelectorAll(".eq-bar").forEach((bar) => {
+        if (active) {
+          bar.classList.remove("paused");
+        } else {
+          bar.classList.add("paused");
+        }
+      });
+    }
+
+    function updatePlayPauseIcon() {
+      const btn = document.getElementById("playPauseBtn");
+      btn.textContent = isPlaying ? "⏸" : "▶";
+      setEqualizerActive(isPlaying);
+    }
+
+    function pauseMusicPlayback() {
+      isPlaying = false;
+      try {
+        htmlAudio.pause();
+      } catch (_) {}
+      updatePlayPauseIcon();
+    }
+
+    function loadSong(index, autoPlay = false) {
+      if (playlist.length === 0) {
+        currentSongIndex = 0;
+        document.getElementById("currentSongTitle").textContent = "No Song Selected";
+        document.getElementById("currentSongArtist").textContent = "ඔයා කැමති සින්දු ටික මෙතනින් Add කරන්න ❤️";
+        document.getElementById("songSeekSlider").value = 0;
+        document.getElementById("songCurrentTime").textContent = "0:00";
+        document.getElementById("songDurationTime").textContent = "0:00";
+        pauseMusicPlayback();
+        return;
+      }
+
+      currentSongIndex = ((index % playlist.length) + playlist.length) % playlist.length;
+      const song = playlist[currentSongIndex];
+
+      document.getElementById("currentSongTitle").textContent = song.title;
+      document.getElementById("currentSongArtist").textContent = song.artist || "Custom Audio Track";
+      document.getElementById("songSeekSlider").value = 0;
+      document.getElementById("songCurrentTime").textContent = "0:00";
+      document.getElementById("songDurationTime").textContent = "0:00";
+
+      if (song.url) {
+        htmlAudio.src = song.url;
+        htmlAudio.load();
+        if (autoPlay) {
+          htmlAudio
+            .play()
+            .then(() => {
+              isPlaying = true;
+              updatePlayPauseIcon();
+              renderPlaylist();
+            })
+            .catch(() => {
+              isPlaying = false;
+              updatePlayPauseIcon();
+            });
+        } else {
+          renderPlaylist();
+        }
+      }
+    }
+
+    function playSongAtIndex(index) {
+      if (playlist.length === 0) {
+        showToast("Please add an audio file first!", "🎵");
+        return;
+      }
+      if (index === currentSongIndex && htmlAudio.src && isPlaying) {
+        pauseMusicPlayback();
+        renderPlaylist();
+        return;
+      }
+      loadSong(index, true);
+    }
+
+    function renderPlaylist() {
+      const container = document.getElementById("playlistContainer");
+      if (playlist.length === 0) {
+        container.innerHTML = `
+          <div class="rounded-2xl border border-rose-500/20 bg-black/40 p-6 text-center font-sinhala text-xs sm:text-sm text-neutral-400">
+            තවම සින්දු එකතු කරලා නැහැ. ඔයා කැමති MP3 හෝ ලොකු Audio file එකක් උඩින් Add කරන්න ❤️
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = playlist
+        .map((song, idx) => {
+          const active = idx === currentSongIndex;
+          const sizeLabel = song.sizeMB ? `${song.sizeMB} MB` : "Audio";
+          return `
+            <div
+              data-song-idx="${idx}"
+              class="flex cursor-pointer items-center justify-between gap-3 rounded-2xl border px-4 py-3 transition ${
+                active
+                  ? "border-rose-500 bg-rose-950/40 text-white"
+                  : "border-rose-500/15 bg-black/50 text-neutral-300 hover:border-rose-500/40 hover:bg-rose-950/20"
+              }"
+            >
+              <div class="flex items-center gap-3 min-w-0">
+                <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-xl bg-rose-600/20 text-xs font-bold text-rose-300">
+                  ${active && isPlaying ? "🔊" : idx + 1}
+                </span>
+                <div class="min-w-0">
+                  <div class="truncate text-sm font-semibold text-white">${song.title}</div>
+                  <div class="truncate text-[11px] text-neutral-400">${song.artist || "My Song"} • ${sizeLabel}</div>
+                </div>
+              </div>
+              <button
+                type="button"
+                data-del-song-id="${song.id}"
+                class="rounded-lg border border-neutral-800 bg-black/60 px-2.5 py-1 text-[11px] text-neutral-400 transition hover:border-red-500 hover:text-red-300"
+              >
+                Remove
+              </button>
+            </div>
+          `;
+        })
+        .join("");
+
+      container.querySelectorAll("[data-song-idx]").forEach((row) => {
+        row.addEventListener("click", (e) => {
+          if (e.target.closest("[data-del-song-id]")) return;
+          const idx = Number(row.dataset.songIdx);
+          playSongAtIndex(idx);
+        });
+      });
+
+      container.querySelectorAll("[data-del-song-id]").forEach((btn) => {
+        btn.addEventListener("click", async (e) => {
+          e.stopPropagation();
+          const songId = btn.dataset.delSongId;
+          const idx = playlist.findIndex((s) => s.id === songId);
+          if (idx === -1) return;
+
+          const removed = playlist[idx];
+          if (removed.url && removed.url.startsWith("blob:")) {
+            URL.revokeObjectURL(removed.url);
+          }
+          await dbDelete("songs", songId);
+          playlist.splice(idx, 1);
+
+          if (playlist.length === 0) {
+            htmlAudio.src = "";
+            loadSong(0, false);
+          } else {
+            if (idx <= currentSongIndex) {
+              currentSongIndex = Math.max(0, currentSongIndex - 1);
+            }
+            loadSong(currentSongIndex, isPlaying);
+          }
+          renderPlaylist();
+          showToast("Song removed!", "🗑️");
+        });
+      });
+    }
+
+    async function addAudioFiles(fileList) {
+      if (!fileList || fileList.length === 0) return;
+      let addedCount = 0;
+
+      for (const file of Array.from(fileList)) {
+        const isAudio =
+          file.type.startsWith("audio/") ||
+          /\.(mp3|m4a|wav|ogg|aac|flac|webm)$/i.test(file.name);
+        if (!isAudio) continue;
+
+        const id = "song_" + Date.now() + "_" + Math.random().toString(36).slice(2, 7);
+        const cleanTitle = file.name.replace(/\.[^/.]+$/, "");
+        const sizeMB = (file.size / (1024 * 1024)).toFixed(1);
+        const blobUrl = URL.createObjectURL(file);
+        activeObjectUrls.push(blobUrl);
+
+        const trackObj = {
+          id,
+          title: cleanTitle,
+          artist: "Sudu & Baba Playlist",
+          sizeMB,
+          url: blobUrl
+        };
+
+        playlist.push(trackObj);
+        await dbPut("songs", {
+          id,
+          title: cleanTitle,
+          artist: "Sudu & Baba Playlist",
+          sizeMB,
+          blob: file
+        });
+        addedCount++;
+      }
+
+      if (addedCount > 0) {
+        renderPlaylist();
+        const firstNewIndex = playlist.length - addedCount;
+        loadSong(firstNewIndex, true);
+        showToast(`${addedCount} song(s) added & playing!`, "🎵");
+      } else {
+        showToast("Please choose a valid audio file.", "⚠️");
+      }
+    }
+
+    document.getElementById("audioFileInput").addEventListener("change", async (e) => {
+      await addAudioFiles(e.target.files);
+      e.target.value = "";
+    });
+
+    const audioDropZone = document.getElementById("audioDropZone");
+    audioDropZone.addEventListener("dragover", (e) => {
+      e.preventDefault();
+      audioDropZone.classList.add("border-rose-400", "bg-rose-950/30");
+    });
+    audioDropZone.addEventListener("dragleave", () => {
+      audioDropZone.classList.remove("border-rose-400", "bg-rose-950/30");
+    });
+    audioDropZone.addEventListener("drop", async (e) => {
+      e.preventDefault();
+      audioDropZone.classList.remove("border-rose-400", "bg-rose-950/30");
+      await addAudioFiles(e.dataTransfer.files);
+    });
+
+    document.getElementById("playPauseBtn").addEventListener("click", () => {
+      if (playlist.length === 0) {
+        showToast("Add a song first to play music!", "🎵");
+        return;
+      }
+      if (!htmlAudio.src) {
+        loadSong(currentSongIndex, true);
+        return;
+      }
+      if (isPlaying) {
+        pauseMusicPlayback();
+      } else {
+        htmlAudio
+          .play()
+          .then(() => {
+            isPlaying = true;
+            updatePlayPauseIcon();
+          })
+          .catch(() => {});
+      }
+      renderPlaylist();
+    });
+
+    document.getElementById("prevSongBtn").addEventListener("click", () => {
+      if (playlist.length === 0) return;
+      loadSong(currentSongIndex - 1, isPlaying);
+    });
+
+    document.getElementById("nextSongBtn").addEventListener("click", () => {
+      if (playlist.length === 0) return;
+      loadSong(currentSongIndex + 1, isPlaying);
+    });
+
+    document.getElementById("volumeSlider").addEventListener("input", (e) => {
+      htmlAudio.volume = Number(e.target.value);
+    });
+
+    document.getElementById("songSeekSlider").addEventListener("input", (e) => {
+      if (Number.isFinite(htmlAudio.duration) && htmlAudio.duration > 0) {
+        const pct = Number(e.target.value) / 100;
+        htmlAudio.currentTime = pct * htmlAudio.duration;
+      }
+    });
+
+    htmlAudio.addEventListener("timeupdate", () => {
+      if (!Number.isFinite(htmlAudio.duration) || htmlAudio.duration <= 0) return;
+      document.getElementById("songCurrentTime").textContent = formatTime(htmlAudio.currentTime);
+      document.getElementById("songDurationTime").textContent = formatTime(htmlAudio.duration);
+      document.getElementById("songSeekSlider").value = String((htmlAudio.currentTime / htmlAudio.duration) * 100);
+    });
+
+    htmlAudio.addEventListener("loadedmetadata", () => {
+      document.getElementById("songDurationTime").textContent = formatTime(htmlAudio.duration);
+    });
+
+    htmlAudio.addEventListener("ended", () => {
+      if (playlist.length > 1) {
+        loadSong(currentSongIndex + 1, true);
+      } else {
+        pauseMusicPlayback();
+        renderPlaylist();
+      }
+    });
+
+    // =========================================================================
+    // INTERACTIVE STORY BOOK LOGIC (3D PAGE FLIP + ADD PAGES)
+    // =========================================================================
+    function renderStoryBook(direction = null) {
+      if (chapters.length === 0) {
+        chapters = [...DEFAULT_CHAPTERS];
+      }
+      currentBookPage = Math.max(0, Math.min(currentBookPage, chapters.length - 1));
+      const page = chapters[currentBookPage];
+
+      const card = document.getElementById("storyBookPageCard");
+      card.classList.remove("book-flip-next", "book-flip-prev");
+      void card.offsetWidth;
+      if (direction === "next") card.classList.add("book-flip-next");
+      if (direction === "prev") card.classList.add("book-flip-prev");
+
+      document.getElementById("bookPageTag").textContent = page.dateTag || "2026";
+      document.getElementById("bookPageCounter").textContent = `Page ${currentBookPage + 1} / ${chapters.length}`;
+      document.getElementById("bookPageTitle").textContent = page.title;
+      document.getElementById("bookPageContent").textContent = page.text;
+
+      document.getElementById("prevBookPageBtn").disabled = currentBookPage === 0;
+      document.getElementById("nextBookPageBtn").disabled = currentBookPage === chapters.length - 1;
+
+      const dotsEl = document.getElementById("bookPageDots");
+      dotsEl.innerHTML = chapters
+        .map(
+          (_, idx) => `
+          <button
+            type="button"
+            data-page-dot="${idx}"
+            aria-label="Go to page ${idx + 1}"
+            class="h-2.5 rounded-full transition-all ${
+              idx === currentBookPage ? "w-6 bg-rose-500" : "w-2.5 bg-neutral-700 hover:bg-rose-400/60"
+            }"
+          ></button>
+        `
+        )
+        .join("");
+
+      dotsEl.querySelectorAll("[data-page-dot]").forEach((dot) => {
+        dot.addEventListener("click", () => {
+          const targetIdx = Number(dot.dataset.pageDot);
+          const dir = targetIdx >= currentBookPage ? "next" : "prev";
+          currentBookPage = targetIdx;
+          renderStoryBook(dir);
+        });
+      });
+    }
+
+    document.getElementById("prevBookPageBtn").addEventListener("click", () => {
+      if (currentBookPage > 0) {
+        currentBookPage--;
+        renderStoryBook("prev");
+      }
+    });
+
+    document.getElementById("nextBookPageBtn").addEventListener("click", () => {
+      if (currentBookPage < chapters.length - 1) {
+        currentBookPage++;
+        renderStoryBook("next");
+      }
+    });
+
+    // Touch swipe support on Story Book page
+    let bookTouchStartX = 0;
+    const bookCardEl = document.getElementById("storyBookPageCard");
+    bookCardEl.addEventListener(
+      "touchstart",
+      (e) => {
+        if (e.changedTouches && e.changedTouches[0]) {
+          bookTouchStartX = e.changedTouches[0].clientX;
+        }
+      },
+      { passive: true }
+    );
+    bookCardEl.addEventListener(
+      "touchend",
+      (e) => {
+        if (!e.changedTouches || !e.changedTouches[0]) return;
+        const diffX = e.changedTouches[0].clientX - bookTouchStartX;
+        if (Math.abs(diffX) > 48) {
+          if (diffX < 0 && currentBookPage < chapters.length - 1) {
+            currentBookPage++;
+            renderStoryBook("next");
+          } else if (diffX > 0 && currentBookPage > 0) {
+            currentBookPage--;
+            renderStoryBook("prev");
+          }
+        }
+      },
+      { passive: true }
+    );
+
+    // Inline Quick Add Page Controls
+    const quickAddPageBox = document.getElementById("quickAddPageBox");
+    document.getElementById("toggleAddPageBoxBtn").addEventListener("click", () => {
+      quickAddPageBox.classList.toggle("hidden");
+    });
+    document.getElementById("cancelQuickPageBtn").addEventListener("click", () => {
+      quickAddPageBox.classList.add("hidden");
+    });
+    document.getElementById("saveQuickPageBtn").addEventListener("click", async () => {
+      const titleVal = document.getElementById("quickPageTitleInput").value.trim();
+      const yearVal = document.getElementById("quickPageYearInput").value.trim() || "2026";
+      const textVal = document.getElementById("quickPageTextInput").value.trim();
+
+      if (!textVal) {
+        showToast("කරුණාකර පිටුවේ කතාව ලියන්න!", "✍️");
+        return;
+      }
+
+      const newChapter = {
+        id: "chap_" + Date.now(),
+        pageNum: chapters.length + 1,
+        title: titleVal || `පිටුව ${chapters.length + 1}`,
+        dateTag: yearVal,
+        text: textVal
+      };
+
+      chapters.push(newChapter);
+      await dbPut("chapters", newChapter);
+      currentBookPage = chapters.length - 1;
+
+      document.getElementById("quickPageTitleInput").value = "";
+      document.getElementById("quickPageYearInput").value = "";
+      document.getElementById("quickPageTextInput").value = "";
+      quickAddPageBox.classList.add("hidden");
+
+      renderStoryBook("next");
+      showToast("අලුත් පිටුව එකතු කළා! 📖", "📖");
+    });
+
+    // =========================================================================
+    // YEAR-ONLY PHOTO GALLERY & LIGHTBOX
+    // =========================================================================
+    function renderGallery() {
+      const yearsSet = new Set(["2026"]);
+      galleryPhotos.forEach((p) => {
+        if (p.year) yearsSet.add(String(p.year).trim());
+      });
+      const sortedYears = Array.from(yearsSet).sort((a, b) => b.localeCompare(a));
+
+      const filtersEl = document.getElementById("galleryYearFilters");
+      const allTabs = ["ALL", ...sortedYears];
+      filtersEl.innerHTML = allTabs
+        .map((yr) => {
+          const active = selectedGalleryYear === yr;
+          const label = yr === "ALL" ? "All Years" : yr;
+          return `
+            <button
+              type="button"
+              data-year-filter="${yr}"
+              class="rounded-xl px-3.5 py-1.5 text-xs font-semibold transition ${
+                active
+                  ? "btn-crimson text-white"
+                  : "border border-rose-500/25 bg-black/60 text-neutral-300 hover:border-rose-500 hover:text-white"
+              }"
+            >
+              ${label}
+            </button>
+          `;
+        })
+        .join("");
+
+      filtersEl.querySelectorAll("[data-year-filter]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          selectedGalleryYear = btn.dataset.yearFilter;
+          renderGallery();
+        });
+      });
+
+      const visiblePhotos =
+        selectedGalleryYear === "ALL"
+          ? galleryPhotos
+          : galleryPhotos.filter((p) => String(p.year).trim() === selectedGalleryYear);
+
+      const gridEl = document.getElementById("galleryGrid");
+      if (visiblePhotos.length === 0) {
+        gridEl.innerHTML = `
+          <div class="col-span-full rounded-2xl border border-rose-500/20 bg-black/40 p-8 text-center text-xs text-neutral-400">
+            No photos for ${selectedGalleryYear} yet.
+          </div>
+        `;
+        return;
+      }
+
+      gridEl.innerHTML = visiblePhotos
+        .map(
+          (photo) => `
+          <div
+            data-lightbox-url="${photo.url}"
+            data-lightbox-year="${photo.year || "2026"}"
+            class="group relative aspect-[4/5] cursor-pointer overflow-hidden rounded-2xl border border-rose-500/25 bg-[#121218] shadow-lg transition hover:border-rose-500"
+          >
+            <img
+              src="${photo.url}"
+              alt="${photo.year || "2026"}"
+              onerror="this.src='https://placehold.co/400x500/18080e/fb7185?text=Memory'"
+              class="h-full w-full object-cover transition duration-500 group-hover:scale-105"
+            />
+            <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
+            <span class="pointer-events-none absolute bottom-3 left-3 rounded-full border border-rose-500/50 bg-black/75 px-3 py-0.5 text-xs font-bold text-rose-300 backdrop-blur-sm">
+              ${photo.year || "2026"}
+            </span>
+          </div>
+        `
+        )
+        .join("");
+
+      gridEl.querySelectorAll("[data-lightbox-url]").forEach((card) => {
+        card.addEventListener("click", () => {
+          document.getElementById("lightboxImg").src = card.dataset.lightboxUrl;
+          document.getElementById("lightboxYearBadge").textContent = card.dataset.lightboxYear;
+          const lb = document.getElementById("photoLightbox");
+          lb.classList.remove("hidden");
+          lb.classList.add("flex");
+        });
+      });
+    }
+
+    document.getElementById("closeLightboxBtn").addEventListener("click", () => {
+      const lb = document.getElementById("photoLightbox");
+      lb.classList.add("hidden");
+      lb.classList.remove("flex");
+    });
+
+    document.getElementById("galleryPhotoInput").addEventListener("change", async (e) => {
+      const files = Array.from(e.target.files || []);
+      if (files.length === 0) return;
+
+      const yearInput =
+        selectedGalleryYear !== "ALL"
+          ? selectedGalleryYear
+          : new Date().getFullYear().toString();
+
+      for (const file of files) {
+        if (!file.type.startsWith("image/")) continue;
+        const id = "photo_" + Date.now() + "_" + Math.random().toString(36).slice(2, 7);
+        const url = URL.createObjectURL(file);
+        activeObjectUrls.push(url);
+
+        const newPhoto = { id, year: yearInput, url };
+        galleryPhotos.unshift(newPhoto);
+        await dbPut("photos", { id, year: yearInput, blob: file });
+      }
+
+      e.target.value = "";
+      renderGallery();
+      showToast(`${files.length} photo(s) added (${yearInput})!`, "📸");
+    });
+
+    // =========================================================================
+    // LOAD SAVED ITEMS FROM INDEXEDDB ON STARTUP
+    // =========================================================================
+    async function loadSavedDataFromIndexedDB() {
+      try {
+        await openLoveDB();
+
+        // 0. Load saved couple settings & love letter
+        const settingsList = await dbGetAll("settings");
+        const settingsMap = {};
+        for (const item of settingsList) {
+          settingsMap[item.key] = item.value;
+        }
+        if (settingsMap.girlBday) {
+          document.getElementById("girlBdayText").textContent = settingsMap.girlBday;
+          document.getElementById("adminGirlBdayInput").value = settingsMap.girlBday;
+        }
+        if (settingsMap.boyBday) {
+          document.getElementById("boyBdayText").textContent = settingsMap.boyBday;
+          document.getElementById("adminBoyBdayInput").value = settingsMap.boyBday;
+        }
+        if (settingsMap.girlPhotoBlob) {
+          const gUrl = URL.createObjectURL(settingsMap.girlPhotoBlob);
+          activeObjectUrls.push(gUrl);
+          document.getElementById("girlPhotoImg").src = gUrl;
+        }
+        if (settingsMap.boyPhotoBlob) {
+          const bUrl = URL.createObjectURL(settingsMap.boyPhotoBlob);
+          activeObjectUrls.push(bUrl);
+          document.getElementById("boyPhotoImg").src = bUrl;
+        }
+        if (settingsMap.loveLetter) {
+          const letterEl = document.getElementById("loveLetterBody");
+          if (letterEl) {
+            letterEl.innerHTML = settingsMap.loveLetter
+              .split(/\n\s*\n/)
+              .map((para) => `<p class="font-sinhala">${para.trim().replace(/\n/g, "<br />")}</p>`)
+              .join("");
+          }
+        }
+        if (settingsMap.babaNoteDraft) {
+          const noteArea = document.getElementById("babaNoteTextarea");
+          const statusEl = document.getElementById("babaNoteStatus");
+          if (noteArea) noteArea.value = settingsMap.babaNoteDraft;
+          if (statusEl) statusEl.textContent = "Saved in browser ❤️";
+        }
+
+        // 1. Load custom audio songs
+        const savedSongs = await dbGetAll("songs");
+        if (savedSongs.length > 0) {
+          playlist = savedSongs.map((s) => {
+            const url = s.blob ? URL.createObjectURL(s.blob) : s.url;
+            if (s.blob) activeObjectUrls.push(url);
+            return {
+              id: s.id,
+              title: s.title,
+              artist: s.artist || "Sudu & Baba Playlist",
+              sizeMB: s.sizeMB,
+              url
+            };
+          });
+        }
+
+        // 2. Load custom story book chapters
+        const savedChapters = await dbGetAll("chapters");
+        if (savedChapters.length > 0) {
+          chapters = [...DEFAULT_CHAPTERS, ...savedChapters];
+        }
+
+        // 3. Load custom gallery photos
+        const savedPhotos = await dbGetAll("photos");
+        if (savedPhotos.length > 0) {
+          const restoredPhotos = savedPhotos.map((p) => {
+            const url = p.blob ? URL.createObjectURL(p.blob) : p.url;
+            if (p.blob) activeObjectUrls.push(url);
+            return { id: p.id, year: p.year || "2026", url };
+          });
+          galleryPhotos = [...restoredPhotos, ...DEFAULT_PHOTOS];
+        }
+      } catch (err) {
+        console.error("IndexedDB load error:", err);
+      }
+
+      renderPlaylist();
+      if (playlist.length > 0) {
+        loadSong(0, true);
+      }
+      renderStoryBook();
+      renderGallery();
+    }
+
+    // =========================================================================
+    // MESSAGE TO BABA (LETTER NOTE) LOGIC
+    // =========================================================================
+    const babaNoteTextarea = document.getElementById("babaNoteTextarea");
+    const babaNoteStatus = document.getElementById("babaNoteStatus");
+
+    if (babaNoteTextarea) {
+      babaNoteTextarea.addEventListener("input", async () => {
+        if (babaNoteStatus) babaNoteStatus.textContent = "Saving...";
+        await dbPut("settings", { key: "babaNoteDraft", value: babaNoteTextarea.value });
+        if (babaNoteStatus) babaNoteStatus.textContent = "Saved in browser ❤️";
+      });
+    }
+
+    document.getElementById("clearBabaNoteBtn").addEventListener("click", async () => {
+      babaNoteTextarea.value = "";
+      await dbPut("settings", { key: "babaNoteDraft", value: "" });
+      if (babaNoteStatus) babaNoteStatus.textContent = "Cleared";
+      showToast("Letter cleared!", "✉️");
+    });
+
+    document.getElementById("copyBabaNoteBtn").addEventListener("click", () => {
+      const text = babaNoteTextarea.value.trim();
+      if (!text) {
+        showToast("මුලින් පණිවිඩයක් ලියන්න!", "✍️");
+        return;
+      }
+      babaNoteTextarea.select();
+      try {
+        document.execCommand("copy");
+      } catch (_) {}
+      showToast("Letter copied! Paste & send to Baba ❤️", "📋");
+    });
+
+    document.getElementById("sendBabaNoteBtn").addEventListener("click", async (e) => {
+      const text = babaNoteTextarea.value.trim();
+      if (!text) {
+        showToast("කරුණාකර බබාට පණිවිඩයක් ලියන්න!", "✍️");
+        return;
+      }
+      await dbPut("settings", { key: "babaNoteDraft", value: babaNoteTextarea.value });
+      if (babaNoteStatus) babaNoteStatus.textContent = "Ready & saved for Baba 💋";
+      spawnKissBurst(e.clientX, e.clientY, 26);
+      showToast("පණිවිඩය සුරැකුවා! Copy කරලා බබාට යවන්න 💋", "✉️");
+    });
+
+    // =========================================================================
+    // ADMIN PANEL LOGIC (PASSCODE: 20260718)
+    // =========================================================================
+    // AMBIENT BACKGROUND PARTICLES, FLOATING KISSES & TOAST HELPER
+    // =========================================================================
+    let toastTimeout = null;
+
+    function showToast(message, icon = "💋") {
+      const box = document.getElementById("toastBox");
+      const iconEl = document.getElementById("toastIcon");
+      const textEl = document.getElementById("toastText");
+      if (!box || !iconEl || !textEl) return;
+
+      iconEl.textContent = icon;
+      textEl.textContent = message;
+      box.classList.remove("hidden");
+      box.classList.add("flex");
+
+      if (toastTimeout) {
+        clearTimeout(toastTimeout);
+      }
+      toastTimeout = setTimeout(() => {
+        box.classList.add("hidden");
+        box.classList.remove("flex");
+      }, 2400);
+    }
+
+    function spawnKissBurst(originX, originY, count = 24) {
+      const layer = document.getElementById("kissLayer");
+      if (!layer) return;
+
+      const emojis = ["💋", "😘", "❤️", "💖", "💋"];
+      const baseX = typeof originX === "number" && !Number.isNaN(originX) ? originX : window.innerWidth / 2;
+      const baseY = typeof originY === "number" && !Number.isNaN(originY) ? originY : window.innerHeight / 2;
+
+      for (let i = 0; i < count; i++) {
+        const el = document.createElement("span");
+        el.className = "floating-kiss";
+        el.textContent = emojis[i % emojis.length];
+
+        const spreadX = (Math.random() - 0.5) * 280;
+        const spreadY = (Math.random() - 0.5) * 140;
+        const riseY = 160 + Math.random() * 240;
+        const dur = (1.8 + Math.random() * 1.4).toFixed(2) + "s";
+        const sizePx = Math.round(22 + Math.random() * 20);
+        const rotStart = Math.round((Math.random() - 0.5) * 36) + "deg";
+        const rotMid = Math.round((Math.random() - 0.5) * 40) + "deg";
+        const rotEnd = Math.round((Math.random() - 0.5) * 55) + "deg";
+
+        el.style.left = `${Math.max(24, Math.min(window.innerWidth - 24, baseX + spreadX))}px`;
+        el.style.top = `${Math.max(24, Math.min(window.innerHeight - 24, baseY + spreadY))}px`;
+        el.style.fontSize = `${sizePx}px`;
+        el.style.setProperty("--driftX", `${Math.round((Math.random() - 0.5) * 140)}px`);
+        el.style.setProperty("--riseY", `${riseY}px`);
+        el.style.setProperty("--dur", dur);
+        el.style.setProperty("--rotStart", rotStart);
+        el.style.setProperty("--rotMid", rotMid);
+        el.style.setProperty("--rotEnd", rotEnd);
+
+        layer.appendChild(el);
+        setTimeout(() => {
+          el.remove();
+        }, 3400);
+      }
+    }
+
+    function initBgParticles() {
+      const container = document.getElementById("bgParticles");
+      if (!container) return;
+      container.innerHTML = "";
+
+      const symbols = ["♥", "❤", "♡"];
+      const particleCount = 16;
+
+      for (let i = 0; i < particleCount; i++) {
+        const dot = document.createElement("span");
+        dot.textContent = symbols[i % symbols.length];
+        dot.style.position = "absolute";
+        dot.style.left = `${(Math.random() * 100).toFixed(1)}%`;
+        dot.style.top = `${(Math.random() * 100).toFixed(1)}%`;
+        dot.style.fontSize = `${Math.round(12 + Math.random() * 14)}px`;
+        dot.style.color = i % 2 === 0 ? "rgba(225, 29, 72, 0.16)" : "rgba(251, 113, 133, 0.11)";
+        dot.style.userSelect = "none";
+        container.appendChild(dot);
+      }
+    }
+
+    window.addEventListener("load", () => {
+      initBgParticles();
+      loadSavedDataFromIndexedDB();
+    });
+  </script>
+</body>
+</html>
